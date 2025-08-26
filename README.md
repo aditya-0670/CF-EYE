@@ -48,7 +48,7 @@ Analyzes the **last 50 contests** of each division (Div 1, 2, 3, and 4), updated
 
 ## 🙋‍♂️ Author
 
-**Nimit Saxena**  
+**Aditya Ojha**  
 Computer Science
 B.Tech (2022–2026), National Institute of Technology , Raipur
 
